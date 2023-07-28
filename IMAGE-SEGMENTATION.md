@@ -4,10 +4,10 @@ the sentence from here https://www.geeksforgeeks.org/thresholding-based-image-se
 
 
 
-Image Thresholding
+Thresholding Based Image Segmentation
 
 this approach is about to intensity of an image's pixels. if intensity more than the threshold value it will be white(1) pixel, is its not it will be black(0).
 
 
 
-Edge Based
+Edge Based Image Segmentation
